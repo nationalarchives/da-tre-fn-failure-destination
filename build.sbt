@@ -3,7 +3,7 @@ import Dependencies._
 ThisBuild / scalaVersion := "2.13.18"
 ThisBuild / version := "0.1.0"
 
-val awsVersion = "2.59.4"
+val awsVersion = "2.60.1"
 val jacksonVersion = "2.18.12"
 
 dependencyOverrides ++= Seq(
@@ -29,13 +29,13 @@ assembly / assemblyMergeStrategy := {
 }
 
 libraryDependencies ++= Seq(
-  "io.cucumber" %% "cucumber-scala" % "8.39.8" % Test,
-  "io.cucumber" % "cucumber-junit" % "7.34.8" % Test,
-  "io.cucumber" % "cucumber-core" % "7.34.8" % Test,
+  "io.cucumber" %% "cucumber-scala" % "9.3.0" % Test,
+  "io.cucumber" % "cucumber-junit" % "8.1.0" % Test,
+  "io.cucumber" % "cucumber-core" % "8.1.0" % Test,
   "com.github.sbt" % "junit-interface" % "0.13.3" % Test,
   "org.scalatest" %% "scalatest" % "3.2.20" % Test,
   "org.scalatestplus" %% "mockito-4-11" % "3.2.18.0" % Test,
-  "uk.gov.nationalarchives" % "da-transform-schemas" % "2.14",
+  "uk.gov.nationalarchives" % "da-transform-schemas" % "2.16",
   "com.amazonaws" % "aws-lambda-java-events" % "3.16.1",
   "org.playframework" %% "play-json" % "3.0.6",
   "software.amazon.awssdk" % "sns" % awsVersion,
