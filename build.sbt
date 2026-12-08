@@ -7,12 +7,13 @@ val awsVersion = "2.60.1"
 val jacksonVersion = "2.23.0"
 
 dependencyOverrides ++= Seq(
-  "com.fasterxml.jackson.core" % "jackson-annotations",
   "com.fasterxml.jackson.core" % "jackson-core",
   "com.fasterxml.jackson.core" % "jackson-databind",
   "com.fasterxml.jackson.datatype" % "jackson-datatype-jdk8",
   "com.fasterxml.jackson.datatype" % "jackson-datatype-jsr310"
 ).map(_ % jacksonVersion)
+
+dependencyOverrides += "com.fasterxml.jackson.core" % "jackson-annotations" % "2.23"
 
 lazy val root = (project in file("."))
   .settings(
